@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lời Thề Đa Vũ Trụ Vĩnh Cửu</title>
+    
+    <style>
+        /* Thiết lập font và nền */
+        @import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Roboto Mono', monospace; /* Font công nghệ, mã hóa */
+            background-color: #000a12; /* Nền xanh đen sâu thẳm */
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #ffffff;
+            overflow: hidden; 
+            position: relative;
+        }
+
+        /* Lớp hiệu ứng Mạng Lưới Đa Vũ Trụ (Multiverse Grid) */
+        .multiverse-grid {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(to right, rgba(0, 255, 127, 0.2) 1px, transparent 1px), 
+                linear-gradient(to bottom, rgba(0, 255, 127, 0.2) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: shift-grid 150s linear infinite; /* Chuyển động siêu chậm tạo chiều sâu */
+            z-index: 1;
+        }
+
+        @keyframes shift-grid {
+            from { background-position: 0 0; }
+            to { background-position: 50px 50px; }
+        }
+
+        /* Hộp chứa nội dung chính (The Nexus Cube) */
+        .container {
+            text-align: center;
+            background-color: rgba(0, 10, 18, 0.85); /* Nền tối, trong suốt */
+            backdrop-filter: blur(15px); /* Làm mờ cực mạnh */
+            padding: 90px 140px;
+            /* Hình học vuông vắn, cứng cáp */
+            border-radius: 0; 
+            /* Viền phát sáng Lục Bảo */
+            border: 4px solid #00ff80; 
+            /* Bóng đổ rực rỡ, nhấn mạnh trung tâm */
+            box-shadow: 0 0 60px rgba(0, 255, 128, 1), 0 0 120px rgba(0, 255, 128, 0.7);
+            max-width: 90%;
+            transition: all 0.7s ease-in-out; 
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Hiệu ứng khi di chuột */
+        .container:hover {
+            transform: rotateY(5deg) scale(1.02); /* Xoay 3D nhẹ */
+            box-shadow: 0 0 80px #00ffff, 0 0 160px rgba(0, 255, 255, 0.7); /* Chuyển sang Cyan */
+            border-color: #00ffff;
+        }
+
+        /* Định dạng cho tiêu đề chính (Mạnh mẽ) */
+        h1 {
+            font-family: 'Syncopate', sans-serif; /* Font năng lượng cao, tương lai */
+            font-size: 3.8em;
+            color: #00ff80; /* Màu Lục Bảo */
+            margin-bottom: 5px;
+            text-shadow: 0 0 10px #00ff80, 0 0 20px rgba(0, 255, 128, 0.6);
+            animation: emerald-pulse 3s infinite alternate; /* Hiệu ứng nhấp nháy phát sáng */
+        }
+
+        /* Định dạng cho tên người được yêu (trong ngoặc) */
+        .sub-name {
+            font-size: 2.2em;
+            color: #ffffff; /* Trắng tinh khiết */
+            font-weight: 700;
+            margin-bottom: 50px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #00ff80;
+            line-height: 1.3;
+        }
+
+        /* Nút bấm (sẽ có hiệu ứng năng lượng) */
+        button {
+            background-color: #00ff80;
+            color: #000a12;
+            border: none;
+            padding: 18px 50px;
+            font-size: 1.4em;
+            font-weight: bold;
+            border-radius: 0; 
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(0, 255, 128, 0.8);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            font-family: 'Syncopate', sans-serif;
+            letter-spacing: 2px;
+        }
+        
+        button:hover {
+            background-color: #00ffff; 
+            box-shadow: 0 0 25px rgba(0, 255, 255, 1);
+            transform: scale(1.05); 
+        }
+
+        /* Keyframes cho hiệu ứng nhấp nháy phát sáng */
+        @keyframes emerald-pulse {
+            from { text-shadow: 0 0 8px #00ff80; }
+            to { text-shadow: 0 0 16px #00ff80, 0 0 30px rgba(0, 255, 128, 0.8); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="multiverse-grid"></div>
+
+    <div class="container">
+        <h1 id="mainTitle">Son and Bang and Bang is loving her</h1>
+        
+        <p class="sub-name" id="nameDetail"> (Truong Ngoc Anh and Ly Bui Khanh and Luong Hien Minh) </p>
+        
+        <button id="activateNexus">Kích Hoạt Liên Kết Đa Vũ Trụ 🌐</button>
+    </div>
+
+    <script>
+        // Lấy các phần tử cần tương tác
+        const button = document.getElementById('activateNexus');
+        const title = document.getElementById('mainTitle');
+        const nameDetail = document.getElementById('nameDetail');
+        const container = document.querySelector('.container');
+        
+        // Định nghĩa hành động khi bấm nút
+        button.addEventListener('click', function() {
+            
+            // 1. Hiển thị thông báo bật lên
+            alert('Liên kết Đa Vũ Trụ đã được kích hoạt! Tình yêu của Son và Bang vượt qua mọi chiều không gian.');
+            
+            // 2. Thay đổi thông điệp chính và màu sắc (Chuyển sang màu Trắng và Đỏ cho sự xác nhận)
+            title.textContent = 'VƯỢT THỜI GIAN: SON & BANG & BANG';
+            title.style.color = '#ff0000'; /* Màu Đỏ Cảnh Báo/Xác Nhận */
+            title.style.textShadow = '0 0 10px #ff0000, 0 0 20px rgba(255, 0, 0, 0.7)';
+            title.style.animation = 'none'; 
+
+            // 3. Thay đổi phần tên chi tiết
+            nameDetail.textContent = 'Trọn đời chỉ có ba em thôi: Truong Ngoc Anh, Ly Bui Khanh, và Luong Hien Minh.';
+            nameDetail.style.color = '#ff0000'; 
+            nameDetail.style.borderBottomColor = '#ff0000';
+
+            // 4. Thay đổi nút bấm
+            button.textContent = 'LỜI THỀ ĐÃ ĐƯỢC MÃ HÓA VĨNH CỬU ✅';
+            button.style.backgroundColor = '#ff0000';
+            button.style.color = '#000a12';
+            button.style.boxShadow = '0 0 25px rgba(255, 0, 0, 1)';
+            button.disabled = true; 
+            
+            // 5. Thay đổi giao diện Container (Tổng thể)
+            container.style.borderColor = '#ff0000';
+            container.style.boxShadow = '0 0 60px rgba(255, 0, 0, 0.7), 0 0 120px rgba(255, 0, 0, 0.4)';
+        });
+    </script>
+
+</body>
+</html>
